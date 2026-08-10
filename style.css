@@ -2,32 +2,57 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
 }
 body{
-    background: #4f4f4f;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2; /*a type of white cream*/
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    min-height: 100vh; /**/
 }
 .container{
-    background: white;
-    width: 400px;
+    background-color: white;
+    width: 400px; /*LARGURA*/
     padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.40);
+    border-radius: 10px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .40);
 }
 h1{
     text-align: center;
-    margin-bottom: 2rem;
+    margin-bottom: 20px; /*space between h1 and input text*/
+}
+h1:hover{
+    color: rgba(0, 0, 0, .40);
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.input-area{
+    display: flex;
+    gap: 10px;
 }
 input{
     flex: 1;
     padding: 10px;
-    font-size: 16px;
 }
 button{
-    padding: 10px 20px;
+    padding: 10px 15px;
     cursor: pointer;
+}
+ul{
+    list-style-type: none;
+    margin: 20px;
+}
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+.completed{
+    text-decoration: line-through;
+}
+.delete-button{
+    margin-left: 10px;
 }
