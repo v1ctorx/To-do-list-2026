@@ -14,6 +14,8 @@ body{
     background-size: cover;
 }
 .container{
+    background-image: url(image/update.png);
+    background-size: cover;
     background-color: white;
     width: 400px;
     padding: 30px;
@@ -64,6 +66,7 @@ li{
     margin-left: 10px;
     padding: 8px 12px;
 }
+
 
 /*MOBILE VERSION 768PX*/
 @media (max-width: 768px){
