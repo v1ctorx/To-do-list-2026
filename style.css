@@ -68,10 +68,16 @@ li{
 }
 
 
-/*MOBILE VERSION 768PX*/
+/*MOBILE VERSION (VERSÃO PARA APARELHO CELULAR) - 768PX*/
 @media (max-width: 768px){
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        padding: 0.5rem;
+    }
     .container{
-        width: 250px;
+        width: 230px;
         padding: 15px;
     }
     h1{
