@@ -25,9 +25,9 @@ button.addEventListener("click", function () {
     });
 
 
-    const deleteButton = document.createElement("button");
+    const deleteButton = document.createElement("span");
 
-    deleteButton.textContent = "Delete";
+    deleteButton.innerHTML = '<i class="fa-solid fa-x"></i>';
 
     deleteButton.classList.add("delete-button");
 
