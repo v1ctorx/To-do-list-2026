@@ -36,16 +36,32 @@ input{
     border-radius: 10px;
     border: 1px black solid
 }
-button{
+
+
+.btn{
     border-radius: 10px;
     border: 1px black solid;
     padding: 10px 15px;
     cursor: pointer;
 }
-button:hover{
-    background-color: #f6f6f6;
-    transition: all 0.7s;
+.btn:hover{
+    background-color: rgb(136, 136, 233);
+    color: white;
 }
+
+/*This Button is responsable to <li>*/
+button{
+    border-radius: 10px;
+    border: 1px black solid;
+    cursor: pointer;
+}
+button:hover{
+   background-color: rgb(243, 50, 50);
+    color: white;
+}
+
+
+/*Part responsable to make the CSS3 and JavaScript works together*/
 ul{
     list-style-type: none;
     margin: 20px;
