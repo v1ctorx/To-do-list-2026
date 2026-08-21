@@ -1,7 +1,9 @@
+/*COLORS OF PAGE*/
 :root{
     --deletebuttonhover: rgb(243, 50, 50);
     --addbuttonhover: rgb(0, 128, 0);
 }
+
 *{
     margin: 0;
     padding: 0;
@@ -58,7 +60,7 @@ input{
 /*This Button is responsible to ADD as a "TASK" <li>*/
 .fa-solid{
     cursor: pointer;
-    font-size: 12px;
+    font-size: 14px;
 }
 .fa-solid:hover{
     color: var(--deletebuttonhover);
@@ -128,7 +130,7 @@ li{
         border: 1px black solid;
     }
     .btn{
-        font-size: 10px;
+        font-size: 12px;
         padding: 6px 12px;
         border-radius: 10px;
         border: 1px black solid;
@@ -145,7 +147,7 @@ li{
     }
     li{
         padding: 7px;
-        font-size: 10px;
+        font-size: 12px;
     }
 
     /*Scrollabar Mobile Version*/
@@ -153,7 +155,7 @@ li{
         width: 4px;
     }
     /*DeleteButton from Task added*/
-    .delete-button{
-        font-size: 8px;
+    .fa-solid{
+        font-size: 14px;
     }
 }
