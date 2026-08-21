@@ -1,3 +1,7 @@
+:root{
+    --addbuttonhover: rgb(136, 136, 233);
+    --deletebuttonhover: rgb(243, 50, 50);
+}
 *{
     margin: 0;
     padding: 0;
@@ -37,31 +41,31 @@ input{
     border: 1px black solid
 }
 
-
+/*This button is resposible to add the Task*/
 .btn{
-    border-radius: 10px;
+    border-radius: 12px;
     border: 1px black solid;
-    padding: 10px 15px;
+    padding: 8px 15px;
     cursor: pointer;
 }
 .btn:hover{
-    background-color: rgb(136, 136, 233);
+    background-color: var(--addbuttonhover);
     color: white;
 }
 
-/*This Button is responsable to <li>*/
-button{
+/*This Button is responsible to <li>*/
+.delete-button{
     border-radius: 10px;
     border: 1px black solid;
     cursor: pointer;
 }
-button:hover{
-   background-color: rgb(243, 50, 50);
+.delete-button:hover{
+   background-color: var(--deletebuttonhover);
     color: white;
 }
 
 
-/*Part responsable to make the CSS3 and JavaScript works together*/
+/*Part responsible to make the CSS3 and JavaScript works together*/
 ul{
     list-style-type: none;
     margin: 20px;
@@ -82,6 +86,8 @@ li{
     padding: 10px;
     border-bottom: 1px solid #ddd;
 }
+
+/*Scrollbar Settings*/
 ::-webkit-scrollbar{
     width: 6px;
 }
@@ -127,9 +133,9 @@ li{
         border-radius: 10px;
         border: 1px black solid;
     }
-    button{
+    .btn{
         font-size: 10px;
-        padding: 10px 12px;
+        padding: 6px 12px;
         border-radius: 10px;
         border: 1px black solid;
     }
@@ -147,9 +153,12 @@ li{
         padding: 7px;
         font-size: 10px;
     }
+
+    /*Scrollabar Mobile Version*/
     ::-webkit-scrollbar{
         width: 4px;
     }
+    /*DeleteButton from Task added*/
     .delete-button{
         padding: 6px 8px;
         font-size: 8px;
