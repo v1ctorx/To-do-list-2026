@@ -10,19 +10,14 @@
     box-sizing: border-box;
 }
 body{
-    font-family: Arial, sans-serif;
-    background-color: #f2f2f2; 
+    font-family: Arial, sans-serif; 
     display: flex;
     justify-content: center;
     align-items: start;
     padding: 10px;
     min-height: 100vh; 
-    background-image: url(image/background-todolist.png);
-    background-size: cover;
 }
 .container{
-    background-image: url(image/update.png);
-    background-size: cover;
     width: 350px;
     padding: 30px;
     border-radius: 10px;
