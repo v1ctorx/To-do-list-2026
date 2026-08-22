@@ -2,7 +2,6 @@ const input = document.querySelector("#taskInput");
 const button = document.querySelector("#addButton");
 const list = document.querySelector("#taskList");
 
-
 button.addEventListener("click", function () {
 
     const task = input.value;

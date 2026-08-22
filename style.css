@@ -53,6 +53,14 @@ input{
     color: white;
 }
 
+/*Filter Part, where I can change the settings*/
+.filters{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    gap: 24px;
+}
 
 /*This Button is responsible to ADD as a "TASK" <li>*/
 .fa-solid{
