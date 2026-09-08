@@ -1,15 +1,20 @@
+/*CORES USADAS NA PÁGINA*/
 :root {
-    --background: #0f1117;
-    --card: #181b23;
-    --card-light: #222631;
-    --primary: #7c6cff;
-    --primary-hover: #9185ff;
-    --text: #f5f5f5;
-    --text-secondary: #9699a5;
-    --border: #2c303b;
-    --danger: #ff5c5c;
-    --success: #58d68d;
+    --background: #0f1117; /*FUNDO DO TO-DO LIST PÁGINA*/
+    --card: #181b23; /*COR DO CARD*/
+    --card-light: #222631; /*SEGUNDA COR DO CARD*/
+    --primary: #7c6cff; /*BOTÕES E ICONES*/
+    --primary-hover: #9185ff; /*COR DO HOVER (AÇÃO APÓS PASSA O CURSOR SOBRE OS BOTÕES E ICONE)*/
+    --text: #f5f5f5; /*COR DO TEXTO*/ 
+    --text-secondary: #9699a5; /*COR DO TEXTO NO HOVER (AÇÃO APÓS PASSA O CURSOR SOBRE OS BOTÕES)*/
+    --border: #2c303b; /*BORDA DO CARD*/
+    --danger: #ff5c5c; /*DELETAR / EXLCUIR A TASK*/ 
+    --success: #58d68d; /*"FEITO" A TASK*/ 
 }
+/*Página totalmente desenvolvida em inglês, utilizando um vocabulário simples para facilitar a compreensão de quem deseja estudar, copiar ou traduzir o projeto.
+
+Observação: adicionarei comentários em português nos três arquivos — HTML, CSS e JavaScript — explicando as principais partes do código.*/ 
+
 
 * {
     margin: 0;
@@ -24,17 +29,12 @@ body {
     align-items: center;
     padding: 20px;
     background:
-        radial-gradient(
-            circle at top,
-            #1c2030,
-            var(--background) 60%
-        );
+    radial-gradient(circle at top, #1c2030, var(--background) 60%);
     font-family: Arial, sans-serif;
     color: var(--text);
 }
 
-
-/*MAIN PAGE*/
+/*MAIN PAGE - CONTEÚDO PRINCIPAL*/
 .task-app {
     width: 100%;
     max-width: 480px;
@@ -45,7 +45,7 @@ body {
     box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
 }
 
-/*HEADER PAGE*/
+/*HEADER PAGE - CABEÇALHO DA PÁGINA*/
 .task-header {
     display: flex;
     justify-content: space-between;
@@ -78,7 +78,7 @@ body {
 }
 
 
-/*INPUT AREA PAGE*/
+/*INPUT AREA PAGE - INPUT DA PÁGINA (COLETA AS INFORMAÇÕES DA PÁGINA)*/
 .task-form {
     display: flex;
     gap: 10px;
@@ -130,7 +130,7 @@ input::placeholder {
     transform: translateY(-2px);
 }
 
-/*FILTERS*/
+/*THE FILTERS -  OS FILTROS*/
 .filters {
     display: flex;
     gap: 6px;
@@ -160,7 +160,7 @@ input::placeholder {
     color: white;
 }
 
-/*TASK SECTION*/
+/*TASK SECTION -  SEÇÃO DAS TASKS (ATIVIDADES)*/
 .task-content {
     margin-top: 10px;
 }
@@ -181,7 +181,7 @@ input::placeholder {
     color: var(--text-secondary);
 }
 
-/*TASK LIST*/
+/*TASK LIST - LISTA DAS TASKS (ATIVIDADES)*/
 #taskList {
     max-height: 280px;
     overflow-y: auto;
@@ -205,8 +205,7 @@ li:hover {
     border-color: var(--primary);
 }
 
-/*TASK TEXT LI*/
-
+/*TASK TEXT LI - ÁREA DO TEXT <li> QUEM VAI GERAR O <LI> PÁGINA SERÁ O JavaScript*/
 .task-text {
     flex: 1;
     font-size: 14px;
@@ -214,8 +213,7 @@ li:hover {
     overflow-wrap: anywhere;
 }
 
-
-/*COMPLETED BUTTON*/
+/*COMPLETED BUTTON - BOTÃO DE COMPLETO*/
 li.completed {
     opacity: 0.55;
 }
@@ -225,8 +223,7 @@ li.completed .task-text {
     color: var(--text-secondary);
 }
 
-
-/*DELETE BUUTON*/
+/*DELETE BUTTON -  BOTÃO DE DELETAR*/
 .delete-button {
     width: 30px;
     height: 30px;
@@ -245,13 +242,12 @@ li.completed .task-text {
 }
 
 
-/*FILTER CLASS PAGE*/
-
+/*FILTER CLASS PAGE - OPÇÕES DOS FILTROS */
 .hidden {
     display: none;
 }
 
-/*SCROLLBAR PAGE*/
+/*SCROLLBAR PAGE -  SCROLLING DA PÁGINA, OU ROLAR DA PÁGINA*/
 ::-webkit-scrollbar {
     width: 5px;
 }
@@ -263,8 +259,7 @@ li.completed .task-text {
     border-radius: 20px;
 }
 
-
-/* MOBILE VERSION 550PX */
+/*MOBILE VERSION 550PX - VERSÃO PARA CELULARES*/
 @media (max-width: 550px) {
     body {
         align-items: flex-start;
@@ -288,3 +283,7 @@ li.completed .task-text {
         padding: 12px;
     }
 }
+
+/*O PROJETO NÃO ESTÁ TOTALMENTE COMPLETO POIS COMECEI COOM UM SIMPLES TO-DO LSIT E AOS POUCOS ESTOU FAZENDO MELHORIAS.
+
+THE PROJECT IS NOT DONE YET, COZ I AM CODING SLOWLY AND MAKING SOME IMPROVIMENT ON VS CODE AND AFTER SETTLE I'LL UPLOAD*/

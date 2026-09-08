@@ -5,24 +5,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Task Flow</title>
+    <title>To-Do List</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css"> <!--CSS3 Part / Folder-->
 
-    <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
-    >
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
 </head>
 
 <body>
 
+    <!--Task Part CENTRAL CARD-->
     <main class="task-app">
-
         <header class="task-header">
 
             <div>
-                <p class="subtitle">Daily Planner</p>
+                <p class="subtitle">Daily Plan</p>
                 <h1>My Tasks</h1>
             </div>
 
@@ -34,70 +31,45 @@
 
 
         <section class="task-form">
-
             <div class="input-wrapper">
 
                 <i class="fa-solid fa-plus"></i>
 
-                <input
-                    type="text"
-                    id="taskInput"
-                    placeholder="What do you need to do?"
-                >
-
+                <input type="text" id="taskInput" placeholder="What do you need to do?">
             </div>
 
-            <button id="addButton" class="add-btn">
-                Add Task
-            </button>
-
+            <button id="addButton" class="add-btn">Add Task</button>
         </section>
 
 
         <section class="filters">
+            <button class="filters-btn active" data-filter="all">All</button> <!--ALL BUTTON-->
 
-            <button
-                class="filters-btn active"
-                data-filter="all"
-            >
-                All
-            </button>
+            <button class="filters-btn" data-filter="active">Active</button> <!--ACTIVE BUTTON-->
 
-            <button
-                class="filters-btn"
-                data-filter="active"
-            >
-                Active
-            </button>
-
-            <button
-                class="filters-btn"
-                data-filter="completed"
-            >
-                Done
-            </button>
-
+            <button class="filters-btn" data-filter="completed">Done</button> <!--COMPLETED BUTTON-->
         </section>
 
 
         <section class="task-content">
-
             <div class="task-title">
 
                 <h2>Today's tasks</h2>
 
                 <i class="fa-regular fa-calendar"></i>
-
             </div>
 
-            <ul id="taskList"></ul>
-
+            <ul id="taskList"></ul> <!--THE JS Part who gonna create the <li> when you click on create the task-->
         </section>
 
     </main>
 
-    <script src="java.js"></script>
+    <script src="java.js"></script> <!--JS Parrt / Folder-->
 
 </body>
 
 </html>
+
+<!--O PROJETO NÃO ESTÁ TOTALMENTE COMPLETO POIS COMECEI COOM UM SIMPLES TO-DO LSIT E AOS POUCOS ESTOU FAZENDO MELHORIAS.
+
+THE PROJECT IS NOT DONE YET, COZ I AM CODING SLOWLY AND MAKING SOME IMPROVIMENT ON VS CODE AND AFTER SETTLE I'LL UPLOAD.-->

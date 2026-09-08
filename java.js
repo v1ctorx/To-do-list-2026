@@ -3,20 +3,20 @@ const addButton = document.querySelector("#addButton");
 const taskList = document.querySelector("#taskList");
 const filterButtons = document.querySelectorAll(".filters-btn");
 
-// The selected filter starts as "all"
+// The selected filter starts as "all" - O FILTRO SELECIONADO COMEÇA COMO "TOODS".
 let currentFilter = "all";
 
-// Add task by clicking the button
+// Add task by clicking the button - PARA ADD A TASK AO CLICAR NO BOTÃO.
 addButton.addEventListener("click", addTask);
 
-// Add task by pressing Enter
+// Add task by pressing Enter - ADD A TASK PRESSIONANDO "ENTER"
 input.addEventListener("keydown", function (event) {
     if (event.key === "Enter") {
         addTask();
     }
 });
 
-// Add a new task
+// Add a new task - PARA ADD A NOVA TASK (ATVIDADE) obs: No caso O "<li>".
 function addTask() {
     const task = input.value.trim();
 
@@ -34,14 +34,14 @@ function addTask() {
     deleteButton.classList.add("delete-button");
     deleteButton.innerHTML = '<i class="fa-solid fa-x"></i>';
 
-    // Complete or undo the task
+    // Complete or undo the task 
     taskText.addEventListener("click", function () {
         li.classList.toggle("completed");
 
         applyFilter();
     });
 
-    // Delete the task
+    // Delete the task - 
     deleteButton.addEventListener("click", function () {
         li.remove();
     });
@@ -57,12 +57,12 @@ function addTask() {
     applyFilter();
 }
 
-// Events for filter buttons
+// Events for filter buttons - FILTRA OS BOTÕES
 filterButtons.forEach(function (filterButton) {
 
     filterButton.addEventListener("click", function () {
 
-        // Remove "active" from every button
+        // Remove "active" from every button -
         filterButtons.forEach(function (button) {
             button.classList.remove("active");
         });
@@ -78,7 +78,7 @@ filterButtons.forEach(function (filterButton) {
 
 });
 
-// Show or hide tasks
+// Show or hide tasks - MOSTRA OU ESCONDE AS ATIVIDADES
 function applyFilter() {
     const tasks = document.querySelectorAll("#taskList li");
 
@@ -106,3 +106,5 @@ function applyFilter() {
         }
     });
 }
+
+// O PROJETO NÃO ESTÁ TOTALMENTE COMPLETO POIS COMECEI COOM UM SIMPLES TO-DO LSIT E AOS POUCOS ESTOU FAZENDO MELHORIAS. AND THE PROJECT IS NOT DONE YET, COZ I AM CODING SLOWLY AND MAKING SOME IMPROVIMENT ON VS CODE AND AFTER SETTLE I'LL UPLOAD
