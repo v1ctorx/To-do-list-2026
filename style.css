@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2; 
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    padding: 10px;
+    min-height: 100vh; 
+    background-image: url(image/background-todolist.png);
+    background-size: cover;
+}
+.container{
+    background-image: url(image/update.png);
+    background-size: cover;
+    width: 350px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .50);
+}
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.input-area{
+    display: flex;
+    gap: 10px;
+}
+input{
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px black solid
+}
+
+
+.btn{
+    border-radius: 10px;
+    border: 1px black solid;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: rgb(136, 136, 233);
+    color: white;
+}
+
+/*This Button is responsable to <li>*/
+button{
+    border-radius: 10px;
+    border: 1px black solid;
+    cursor: pointer;
+}
+button:hover{
+   background-color: rgb(243, 50, 50);
+    color: white;
+}
+
+
+/*Part responsable to make the CSS3 and JavaScript works together*/
+ul{
+    list-style-type: none;
+    margin: 20px;
+}
+#taskList {
+    max-height: 100px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 8px;
+}
+li{
+    overflow-y: auto;
+    overflow-y: hidden;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+::-webkit-scrollbar{
+    width: 6px;
+}
+::-webkit-scrollbar-track{
+    background-color: white;
+    border-radius: 16px;
+}
+::-webkit-scrollbar-thumb{
+    background: blue;
+    border-radius: 16px;
+}
+::-webkit-scrollbar-thumb:hover{
+    background: rgb(46, 46, 245);
+}
+.completed{
+    text-decoration: line-through;
+}
+.delete-button{
+    font-size: 10px;
+    margin-left: 10px;
+    padding: 8px 12px;
+}
+
+
+/*MOBILE VERSION (VERSÃO PARA APARELHO CELULAR) - 768PX*/
+@media (max-width: 768px){
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        padding: 0.5rem;
+    }
+    .container{
+        width: 240px;
+        padding: 10px;
+    }
+    h1{
+        margin-top: 10px;
+        font-size: 16px;
+    }
+    input{
+        font-size: 10px;
+        border-radius: 10px;
+        border: 1px black solid;
+    }
+    button{
+        font-size: 10px;
+        padding: 10px 12px;
+        border-radius: 10px;
+        border: 1px black solid;
+    }
+    ul{
+        margin: 10px;
+        font-size: 12px;
+    }
+    #taskList {
+        max-height: 110px;
+        overflow-y: auto;
+        overflow-x: hidden;
+        padding-right: 8px;
+    }
+    li{
+        padding: 7px;
+        font-size: 10px;
+    }
+    ::-webkit-scrollbar{
+        width: 4px;
+    }
+    .delete-button{
+        padding: 6px 8px;
+        font-size: 8px;
+        border-radius: 8px;
+    }
+}
