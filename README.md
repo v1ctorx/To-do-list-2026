@@ -1,71 +1,83 @@
-# To-Do List 2026 📝
+✅ My Tasks
 
-A simple, clean to-do list app built with vanilla HTML, CSS, and JavaScript. Add tasks, mark them as completed, and delete them when you're done — all with a responsive design that works on mobile too.
+My Tasks is a simple and responsive to-do list application built with HTML, CSS, and JavaScript. It helps users organize their daily activities through a clean, modern, and easy-to-use interface.
 
-## Features
+🚀 Features
 
-- ✅ Add new tasks
-- ✅ Mark tasks as completed (click the task text to toggle a strikethrough)
-- 🗑️ Delete tasks
-- 📱 Responsive layout (mobile-friendly at 768px and below)
-- 🎨 Custom background images and styled UI
+Add new tasks using the button or the Enter key
 
+Mark tasks as completed by clicking their text
 
-## Project Structure
+Delete tasks from the list
 
-```
-├── index.html      # Main HTML structure
-├── style.css        # Styling and responsive design
-├── java.js           # App logic (add, complete, delete tasks)
-└── image/
-    ├── background-todolist.png
-    └── update.png
-```
+Filter tasks by All, Active, or Done
 
-## Tech Stack
+Automatically focus the input after adding a task
 
-- **HTML5** — structure
-- **CSS3** — styling, flexbox layout, media queries
-- **JavaScript (Vanilla)** — DOM manipulation, event handling
+Prevent empty tasks from being added
 
-## Getting Started
+Responsive layout for desktop and mobile devices
 
-### Prerequisites
+Custom dark interface with hover effects and animations
 
-Just a web browser — no build tools or dependencies required.
+🛠️ Technologies Used
 
-### Installation
+HTML5
 
-1. Clone the repository
-   ```bash
-   git clone https://github.com/your-username/your-repo-name.git
-   ```
-2. Navigate into the project folder
-   ```bash
-   cd your-repo-name
-   ```
-3. Open `index.html` in your browser (or use a tool like the VS Code "Live Server" extension)
+CSS3
 
-## How It Works
+JavaScript
 
-- Type a task into the input field and click **Add** (or the button) to add it to the list.
-- Click on a task's text to mark it as completed (adds a strikethrough).
-- Click **Delete** next to a task to remove it from the list.
+Flexbox
 
-> Note: Tasks are not currently saved between page reloads, since there's no local storage or backend connected yet.
+Media queries
 
-## Possible Improvements
+Font Awesome
 
-- [ ] Save tasks with `localStorage` so they persist on refresh
-- [ ] Add due dates or priority levels
-- [ ] Add an "Edit task" feature
-- [ ] Filter tasks (All / Active / Completed)
-- [ ] Press "Enter" to add a task, not just clicking the button
+📁 Project Structure
 
-## License
+my-tasks/
+├── index.html
+├── style.css
+├── java.js
+└── README.md
 
-This project is open source and available under the [MIT License](LICENSE).
+▶️ How to Run the Project
 
-## Author
+Download or clone this repository.
 
-*(Victor Cardoso / https://github.com/v1ctorx)*
+Open the project folder in Visual Studio Code.
+
+Open index.html in your browser or run it with the Live Server extension.
+
+No installation or additional dependencies are required.
+
+💡 How to Use
+
+Type a task in the input field.
+
+Click Add Task or press Enter.
+
+Click the task text to mark it as completed.
+
+Use the filters to view all, active, or completed tasks.
+
+Click the X icon to delete a task.
+
+🔮 Future Improvements
+
+Save tasks with LocalStorage
+
+Add an edit task option
+
+Display the number of remaining tasks
+
+Add due dates and priority levels
+
+Include light and dark themes
+
+👨‍💻 Author
+
+Developed by Victor Cardoso as part of his front-end development studies.
+
+If you enjoyed this project, consider leaving a ⭐ on the repository!
