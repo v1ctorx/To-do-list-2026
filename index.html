@@ -7,6 +7,8 @@
 
     <title>My Tasks</title>
 
+    <link rel="icon" type="image/png" href="images/icon.png">
+
     <link rel="stylesheet" href="style.css">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
@@ -17,8 +19,8 @@
     <main class="task-app">
         <header class="task-header">
 
-            <div>
-                <p class="subtitle">Daily Plan</p>
+            <div class="titles">
+                <p class="subtitle">Daily Task</p>
                 <h1>My Tasks</h1>
             </div>
 
@@ -34,7 +36,7 @@
 
                 <i class="fa-solid fa-plus"></i>
 
-                <input type="text" id="taskInput" placeholder="What do you need to do?">
+                <input type="text" id="taskInput" placeholder="Add your tasks here...">
             </div>
 
             <button id="addButton" class="add-btn">Add Task</button>
@@ -58,7 +60,9 @@
                 <i class="fa-regular fa-calendar"></i>
             </div>
 
-            <ul id="taskList"></ul> <!--THE JS Part who gonna create the <li> when you click on create the task-->
+            <ul id="taskList">
+                
+            </ul> <!--THE JS Part who gonna create the <li> when you click on create the task-->
         </section>
 
     </main>
