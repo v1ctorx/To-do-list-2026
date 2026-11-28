@@ -20,6 +20,7 @@
 
 body {
     min-height: 100vh;
+    overflow: hidden;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -33,6 +34,9 @@ body {
 .task-app {
     width: 100%;
     max-width: 480px;
+    max-height: 450px;
+    display: flex;
+    flex-direction: column;
     padding: 30px;
     background: var(--card);
     border: 1px solid var(--borda);
@@ -153,6 +157,10 @@ input::placeholder {
 }
 
 .task-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
     margin-top: 10px;
 }
 
